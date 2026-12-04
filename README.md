@@ -4,16 +4,22 @@
  
 ###  Featured Projects
  
-**SteamSense AI** — *Player sentiment analysis around game updates*
+**[SteamSense AI](https://github.com/Recep-ERGULER/SteamSense-AI)** — *Player sentiment analysis around game updates*
+
 Analyzes Steam reviews before and after major updates across 10 games. Includes a DistilBERT sentiment classifier trained on 57K+ reviews (88% macro F1), topic classification, player segmentation by playtime, and a Turkish-language assistant that answers questions about the data — all in an interactive Streamlit dashboard.
+
 `Python` `PyTorch` `Hugging Face Transformers` `Sentence Transformers` `scikit-learn` `Pandas` `Streamlit` `Plotly`
  
-**MetinKalkan** — *Personal data detection & masking for Turkish text*
+**[MetinKalkan](https://github.com/Recep-ERGULER/MetinKalkan)** — *Personal data detection & masking for Turkish text*
+
 A hybrid NLP tool that finds and masks names, phone numbers, emails, Turkish ID numbers and IBANs in Turkish documents. Combines a Turkish NER model with context rules and regular expressions, supports TXT / DOCX / PDF input, and runs fully locally.
+
 `Python` `NER` `Transformers` `Regex` `Streamlit`
  
-**Knockout** — *Boxing & strength training tracker*
+**[Knockout](https://github.com/Recep-ERGULER/KnockOut-App)** — *Boxing & strength training tracker*
+
 An offline-first mobile app for planning and logging boxing and strength workouts. Data is stored on-device (SQLite) and synced to the cloud through a queue when the connection returns.
+
 `JavaScript` `React Native` `Expo` `Firebase / Firestore` `SQLite`
  
 ### Tech Stack
